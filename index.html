@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>School Management Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header">
+        <button id="toggle-sidebar" aria-label="Toggle menu" class="icon-btn">
+            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <h1 class="logo">School<span class="logo-accent">Demo</span></h1>
+        <nav class="header-nav">
+            <a href="#/dashboard">Dashboard</a>
+            <a href="#/pricing">Pricing</a>
+            <a href="#/login">Login</a>
+        </nav>
+        <button id="dynamic-btn" class="btn-primary">Do you want to make this DYNAMIC?</button>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+        <nav class="nav">
+            <a href="#/dashboard">Dashboard</a>
+            <div class="nav-group">
+                <span class="nav-group-title">Management</span>
+                <a href="#/students">Students</a>
+                <a href="#/payments">Fee Payments</a>
+                <a href="#/audit">Audit Log</a>
+            </div>
+            <div class="nav-group">
+                <span class="nav-group-title">Public</span>
+                <a href="#/home">Home</a>
+                <a href="#/about">About</a>
+                <a href="#/features">Features</a>
+                <a href="#/contact">Contact</a>
+            </div>
+        </nav>
+    </aside>
+
+    <main class="main" id="main-content">
+        <!-- dynamic content will be injected here -->
+    </main>
+
+    <script src="./js/data.js"></script>
+    <script src="./js/router.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>

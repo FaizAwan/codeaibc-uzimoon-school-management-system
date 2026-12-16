@@ -1,2 +1,5 @@
-# codeaibc-uzimoon-school-management-system
-School Management System by Uzair
+# School Management System
+
+Built by **Uzair** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/uzimoon/school-management-system/
