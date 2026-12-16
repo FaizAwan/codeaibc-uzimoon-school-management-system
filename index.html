@@ -2,17 +2,23 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>School Management Demo</title>
+    <title>SchoolDemo — School Management System</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SchoolDemo is a demo school management system: students, attendance, fees, exams, library, transport, payroll and more — running entirely in your browser.">
+    <meta name="theme-color" content="#0069d9">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"SchoolDemo","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"6000","priceCurrency":"PKR"}}
+    </script>
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="header">
         <button id="toggle-sidebar" aria-label="Toggle menu" class="icon-btn">
-            <svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
         </button>
         <h1 class="logo">School<span class="logo-accent">Demo</span></h1>
-        <nav class="header-nav">
+        <nav class="header-nav" aria-label="Main">
             <a href="#/dashboard">Dashboard</a>
             <a href="#/pricing">Pricing</a>
             <a href="#/login">Login</a>
@@ -20,31 +26,27 @@
         <button id="dynamic-btn" class="btn-primary">Do you want to make this DYNAMIC?</button>
     </header>
 
-    <aside class="sidebar" id="sidebar">
-        <nav class="nav">
-            <a href="#/dashboard">Dashboard</a>
-            <div class="nav-group">
-                <span class="nav-group-title">Management</span>
-                <a href="#/students">Students</a>
-                <a href="#/payments">Fee Payments</a>
-                <a href="#/audit">Audit Log</a>
-            </div>
-            <div class="nav-group">
-                <span class="nav-group-title">Public</span>
-                <a href="#/home">Home</a>
-                <a href="#/about">About</a>
-                <a href="#/features">Features</a>
-                <a href="#/contact">Contact</a>
-            </div>
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar navigation">
+        <nav class="nav" id="sidebar-nav">
+            <!-- built by js/app.js from the module registry -->
         </nav>
     </aside>
 
-    <main class="main" id="main-content">
-        <!-- dynamic content will be injected here -->
+    <main class="main" id="main-content" tabindex="-1">
+        <!-- dynamic content injected here -->
     </main>
+
+    <div id="modal-root"></div>
+    <div id="toast-root" aria-live="polite"></div>
 
     <script src="./js/data.js"></script>
     <script src="./js/router.js"></script>
+    <script src="./js/ui.js"></script>
+    <script src="./js/schema.js"></script>
+    <script src="./js/crud.js"></script>
+    <script src="./js/pages/dashboard.js"></script>
+    <script src="./js/pages/public.js"></script>
+    <script src="./js/pages/saas.js"></script>
     <script src="./js/app.js"></script>
 </body>
 </html>
